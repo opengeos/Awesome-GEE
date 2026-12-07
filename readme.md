@@ -39,6 +39,7 @@
 - [Earth Engine API on GitHub](https://github.com/google/earthengine-api)
 - [Google Earth Engine Community Tutorials](https://github.com/google/earthengine-community)
 - [Google Earth Engine Community Developer Resources](https://developers.google.com/earth-engine/tutorials/community/developer-resources)
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 25.9M+ structured CSV datasets across 182+ families and 56 native languages via REST API and MCP.
 
 ## Get Started
 
