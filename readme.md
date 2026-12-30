@@ -271,6 +271,7 @@
 - [LYRASENSE](https://lyrasense.com) - Agentic AI platform for Google Earth Engine with notebook environment, 28+ analysis templates, and automated satellite data workflows.
 - [Similar Earth](https://similar.earth) - Open source similarity search engine built on AlphaEarth to find places on Earth that look alike.
 - [SatLit](https://github.com/Mastro1/SatLit) - A no-code Streamlit dashboard for extracting satellite and climate datasets from Google Earth Engine.
+- [FloodWatch.PH](https://github.com/xmpuspus/floodwatch-ph) - Maps flood extent in the Philippines from Sentinel-1 imagery in Earth Engine and estimates flood recurrence separately with AlphaEarth.
 
 ## Free Courses
 
